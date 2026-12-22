@@ -1,0 +1,4 @@
+Keep function signatures, function calls, and assignments on one line when readable; keep large dictionaries and genuinely complex expressions structured across multiple lines.
+
+
+Repository map: start with README.md. The paper pipeline is the `semcg/` package (run_semcg.py, make_paper_figures.py); its module names follow the manuscript notation (see semcg/config.py). Model definitions are in semcg/models.py. Checkpoint assets live in the GitHub release checkpoints-v1; checkpoints/manifest.json specifies SHA-256, release names and installation paths. Use scripts/download_checkpoints.py and CINEMA_RESULTS_ROOT; never commit checkpoint binaries, MRI data, activation caches, generated outputs (semcg_outputs/, reference_outputs/) or notebook backup files. Clear notebook cell outputs and attachments before publishing. Do not conflate fixed-budget and variable-size intervention comparisons.

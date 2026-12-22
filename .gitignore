@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+dissect_outputs/
+semcg_outputs/
+reference_outputs/
+cinema_results/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.safetensors
+.env
+.env.*
